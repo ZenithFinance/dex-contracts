@@ -1,29 +1,23 @@
-node_modules
-.env
-
-# Hardhat files
-/cache
-/artifacts
-/out
-/lib
-
-# TypeChain files
-/typechain
-/typechain-types
-
-# solidity-coverage files
-/coverage
-/coverage.json
-
-# Hardhat Ignition default folder for deployments against a local node
-ignition/deployments/chain-31337
-
-/scripts/foundry
-
-# Ignores development broadcast logs
-!/broadcast
-/broadcast/*/31337/
-broadcast
-
-# Docs
-docs/
+/nbproject/
+/.idea/*
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+node_modules/
+vendor/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.egg-info/
+.tox/
+.bundle/
+Pods/
+.gradle/
+.terraform/
+bower_components/
+.cache/
+coverage/
